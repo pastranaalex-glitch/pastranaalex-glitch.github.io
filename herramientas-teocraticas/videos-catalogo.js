@@ -32,6 +32,20 @@ window.CATALOGO_VIDEOS_HT = [
     nota: 'Vídeo en preparación para publicar. Contiene imágenes ilustrativas creadas con ayuda de inteligencia artificial.'
   },
   {
+    id: 'jesus-nacio-25-diciembre',
+    categoria: 'biblicos',
+    titulo: '¿Nació Jesús el 25 de diciembre?',
+    descripcion: 'Un recorrido por los relatos bíblicos y las pistas históricas relacionadas con la fecha del nacimiento de Jesús, incluyendo el censo, los pastores y una cronología aproximada.',
+    estado: 'proximamente',
+    portada: 'imagenes/videos-biblicos.svg',
+    portadaAlt: 'Ilustración de un libro abierto y un paisaje de montañas',
+    archivo: '',
+    descarga: '',
+    duracion: '2 min 19 s',
+    fecha: '',
+    nota: 'Vídeo terminado, pendiente de alojar el MP4 para activar la reproducción y la descarga. Incluye escenas ilustrativas creadas con inteligencia artificial.'
+  },
+  {
     id: 'maravillas-naturaleza',
     categoria: 'naturaleza',
     titulo: 'Maravillas de la naturaleza',
