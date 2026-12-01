@@ -60,6 +60,20 @@ window.CATALOGO_VIDEOS_HT = [
     nota: 'Vídeo sobre el vuelo silencioso de la lechuza. Contiene recreaciones ilustrativas generadas con inteligencia artificial.'
   },
   {
+    id: 'cuando-el-mar-responde',
+    categoria: 'naturaleza',
+    titulo: 'Cuando el mar responde',
+    descripcion: 'Descubre cómo los delfines utilizan la ecolocalización: emiten chasquidos, escuchan los ecos y obtienen información de lo que les rodea bajo el agua.',
+    estado: 'proximamente',
+    portada: 'imagenes/video-cuando-el-mar-responde.webp',
+    portadaAlt: 'Delfín nadando bajo el mar y título Cuando el mar responde',
+    archivo: '',
+    descarga: '',
+    duracion: '1 min 15 s',
+    fecha: '',
+    nota: 'Vídeo terminado, pendiente de publicar su MP4. Contiene ilustraciones y recreaciones generadas con inteligencia artificial.'
+  },
+  {
     id: 'maravillas-naturaleza',
     categoria: 'naturaleza',
     titulo: 'Maravillas de la naturaleza',
