@@ -41,6 +41,7 @@
           <div class="ht-video-card-body"><span class="ht-media-badge">${published ? 'Disponible' : 'Próximamente'}</span>
           <h3>${escape(item.titulo)}</h3><p>${escape(item.descripcion)}</p>
           ${published && item.duracion ? `<span class="ht-video-meta">Duración: ${escape(item.duracion)}</span>` : ''}
+          ${published ? `<div class="ht-video-counters" data-video-counters="${escape(item.id)}" aria-label="Estadísticas del vídeo"><span data-video-views="${escape(item.id)}" title="Reproducciones de al menos cinco segundos desde esta web">▶ Vistas: pendientes</span><span data-video-downloads="${escape(item.id)}" title="Solicitudes del MP4 registradas por GitHub Releases, pueden incluir reproducciones">↓ Descargas: consultando…</span></div>` : ''}
           ${item.nota ? `<p class="ht-video-note">${escape(item.nota)}</p>` : ''}
           ${published ? `<div class="ht-video-actions"><button class="btn btn-primary" type="button" data-video-play="${escape(item.id)}">Ver vídeo</button>${download ? `<a class="btn btn-secondary" href="${escape(download)}" data-video-download="${escape(item.id)}" download>Descargar MP4</a>` : ''}</div>` : ''}
           </div></article>`;
@@ -53,14 +54,9 @@
     groups.forEach(group => { const section = document.getElementById(group); if(section) section.hidden = active !== 'todos' && active !== group; });
   }
   function metric(kind, item) {
-    // Future aggregate statistics integration. No cookies, visitor identifier or
-    // outgoing request is created unless an HTTPS endpoint is explicitly configured.
+    // Solo eventos de la página. El módulo independiente registra visualizaciones
+    // cuando el backend está configurado; no almacena datos de visitantes.
     window.dispatchEvent(new CustomEvent('ht:video-' + kind, {detail: {id:item.id}}));
-    const endpoint = window.HT_CONFIG?.videoStatsEndpoint;
-    if (typeof endpoint !== 'string' || !endpoint.startsWith('https://')) return;
-    fetch(endpoint, {method:'POST', headers:{'Content-Type':'application/json'},
-      body:JSON.stringify({video:item.id,event:kind}), credentials:'omit',
-      referrerPolicy:'no-referrer',keepalive:true}).catch(() => {});
   }
   function openVideo(id, trigger) {
     const item = records.find(record => record.id === id);

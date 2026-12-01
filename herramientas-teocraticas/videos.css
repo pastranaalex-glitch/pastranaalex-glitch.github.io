@@ -67,3 +67,9 @@
 @media(max-width:770px){.ht-header-with-videos .header-inner{flex-wrap:wrap;justify-content:center;padding:12px 0;row-gap:8px}.ht-header-with-videos .brand{width:100%;justify-content:center}.ht-header-with-videos .primary-nav{width:100%;margin-left:0;justify-content:center;flex-wrap:wrap;gap:0}.ht-header-with-videos .primary-nav a{font-size:.875rem;min-height:44px;padding:10px 5px}.ht-video-group{scroll-margin-top:9rem}}
 @media(max-width:770px){.ht-media-categories{grid-template-columns:1fr}.ht-media-category{grid-template-columns:10rem minmax(0,1fr)}.ht-media-category img{height:100%;max-height:none;min-height:12rem}.ht-video-grid{grid-template-columns:1fr}.ht-media-upcoming{align-items:flex-start;flex-direction:column;gap:.7rem}}
 @media(max-width:570px){.ht-media-heading h2{font-size:1.7rem}.ht-media-category{grid-template-columns:1fr}.ht-media-category img{min-height:0;max-height:14rem}.ht-media-category>div{padding:1.2rem}.ht-video-hero{padding:2rem 0}.ht-video-intro{font-size:1rem}.ht-video-dialog{padding:.75rem}.ht-video-actions{width:100%}.ht-video-actions .btn{flex:1}}
+
+/* Estadísticas reales de vídeos: diseño discreto y adaptable a móvil. */
+.ht-video-counters{display:flex;flex-wrap:wrap;gap:.45rem .8rem;margin:.1rem 0 1rem;color:#355944;font-size:.875rem;line-height:1.55;font-variant-numeric:tabular-nums}
+.ht-video-counters span{border:1px solid #d5e4d7;border-radius:.65rem;background:#f4f8f2;padding:.33rem .65rem}
+.ht-video-stats-note{margin:0 0 1.5rem!important;color:#52675a;font-size:.85rem!important;line-height:1.6!important}
+@media(max-width:570px){.ht-video-counters{flex-direction:column;align-items:flex-start}}
