@@ -11,6 +11,7 @@
   <meta property="og:description" content="Herramientas prácticas, gratuitas e independientes. Sin anuncios, sin registros y sin complicaciones.">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="videos.css?v=20261201-1">
   <script defer src="catalogo.js?v=15"></script>
   <script defer src="config.js"></script>
   <script defer src="app.js?v=16"></script>
@@ -41,10 +42,10 @@
   </svg>
   <a class="skip-link" href="#herramientas">Saltar a las aplicaciones</a>
 
-  <header class="site-header" id="inicio">
+  <header class="site-header ht-header-with-videos" id="inicio">
     <div class="container header-inner">
       <a class="brand" href="#inicio" aria-label="Herramientas Teocráticas, inicio"><span class="brand-symbol"><svg class="icon"><use href="#ico-book"/></svg></span><span class="brand-title">Herramientas <strong>Teocráticas</strong></span></a>
-      <nav class="primary-nav" aria-label="Navegación principal"><a href="#inicio" aria-current="page">Inicio</a><a href="#herramientas">Aplicaciones</a><a href="#sugerencias">Sugerencias</a></nav>
+      <nav class="primary-nav" aria-label="Navegación principal"><a href="#inicio" aria-current="page">Inicio</a><a href="#herramientas">Aplicaciones</a><a href="videos.html">Vídeos</a><a href="#sugerencias">Sugerencias</a></nav>
       <button id="share-header" type="button" class="header-cta" title="Compartir esta página"><svg class="icon"><use href="#ico-share"/></svg> Compartir</button>
     </div>
   </header>
@@ -65,11 +66,24 @@
 
     <section class="catalog section" id="herramientas" aria-labelledby="catalog-title">
       <div class="container">
-        <div class="section-head"><div><span class="section-kicker">BIBLIOTECA DE APLICACIONES</span><h2 id="catalog-title">Nuestras herramientas</h2><p>Consulta las seis fichas. Hay cuatro programas disponibles para descargar: Mis Horas de Predicación, Lector Fácil, Panel del Precursor y Organizador de Reuniones PRO. Los demás siguen en revisión.</p></div><span class="catalog-count" id="catalog-count" aria-live="polite">6 herramientas</span></div>
+        <div class="section-head"><div><span class="section-kicker">BIBLIOTECA DE APLICACIONES</span><h2 id="catalog-title">Nuestras herramientas</h2><p>Consulta las fichas y descarga los programas disponibles para Android y Windows. Las herramientas que todavía están en revisión se publicarán cuando estén preparadas.</p></div><span class="catalog-count" id="catalog-count" aria-live="polite">7 herramientas</span></div>
         <div class="search-panel"><div class="search-wrap"><svg class="icon"><use href="#ico-search"/></svg><label class="sr-only" for="search">Buscar una herramienta</label><input id="search" type="search" placeholder="Buscar una aplicación por su nombre..." autocomplete="off"></div></div>
         <div class="card-grid" id="app-grid" aria-live="polite"></div><p class="empty-results" id="empty-results" hidden>No hay resultados. Prueba con otra palabra.</p>
       </div>
     </section>
+
+    <section class="ht-media-section section" id="videos" aria-labelledby="media-home-title">
+      <div class="container">
+        <div class="ht-media-heading"><div><span class="ht-media-kicker">NUEVO APARTADO</span><h2 id="media-home-title">Vídeos para disfrutar y compartir</h2><p>Temas bíblicos y naturaleza, para ver personalmente y compartir con otras personas para que también puedan beneficiarse.</p></div><a class="btn btn-primary" href="videos.html">Explorar los vídeos</a></div>
+        <div class="ht-media-upcoming" id="proximamente"><span class="ht-media-badge">Próximamente</span><p>Estamos preparando los primeros vídeos de esta nueva colección. Los publicaremos aquí para verlos en la web y descargarlos cuando estén disponibles.</p></div>
+        <div class="ht-media-categories">
+          <a class="ht-media-category" href="videos.html#biblicos"><img src="imagenes/videos-biblicos.svg" alt="Ilustración de un libro abierto junto a un paisaje" width="640" height="360" loading="lazy"><div><span class="ht-media-kicker">TEMAS BÍBLICOS</span><h3>Vídeos bíblicos</h3><p>Historias, esperanza y reflexiones para conversar y animar a otras personas.</p><span class="ht-media-textlink">Ver la colección</span></div></a>
+          <a class="ht-media-category" href="videos.html#naturaleza"><img src="imagenes/videos-naturaleza.svg" alt="Ilustración de montañas, árboles y un río" width="640" height="360" loading="lazy"><div><span class="ht-media-kicker">OBSERVAR Y DESCUBRIR</span><h3>Naturaleza</h3><p>Animales, paisajes y maravillas naturales que invitan a aprender y reflexionar.</p><span class="ht-media-textlink">Ver la colección</span></div></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="ht-media-news section" id="noticias" aria-labelledby="media-news-title"><div class="container"><div class="ht-media-heading"><div><span class="ht-media-kicker">NOVEDADES DEL PROYECTO</span><h2 id="media-news-title">Noticias</h2></div></div><article class="ht-media-news-card"><div class="ht-media-news-meta"><time datetime="2026-12-01">1 de diciembre de 2026</time><span class="ht-media-badge">Próximamente</span></div><h3>Preparamos una nueva colección de vídeos bíblicos y de naturaleza</h3><p>Herramientas Teocráticas abre un apartado de vídeos para disfrutar personalmente y compartir con otras personas. También podrán utilizarse como apoyo para conversar, reflexionar y animar, de modo que otros se beneficien de su contenido.</p><p>Los primeros vídeos están en preparación. A medida que los publiquemos, encontrarás en su ficha las opciones para verlos y descargarlos gratuitamente.</p><a class="ht-media-textlink" href="videos.html">Conocer el nuevo apartado de vídeos</a></article></div></section>
 
     <section class="values-banner" aria-label="Compromisos del proyecto"><div class="container values-grid"><div><svg class="icon"><use href="#ico-heart"/></svg><span><strong>Siempre gratis</strong><small>Sin anuncios ni donaciones</small></span></div><div><svg class="icon"><use href="#ico-shield"/></svg><span><strong>Probadas antes de publicar</strong><small>Fiabilidad antes que cantidad</small></span></div><div><svg class="icon"><use href="#ico-lock"/></svg><span><strong>Privacidad</strong><small>Sin cuentas ni perfiles públicos</small></span></div></div></section>
 

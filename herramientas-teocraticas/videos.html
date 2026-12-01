@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f5f4ef">
+  <meta name="description" content="Próximamente en Herramientas Teocráticas: vídeos bíblicos y de naturaleza para disfrutar personalmente y compartir con otras personas.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Vídeos bíblicos y naturaleza | Herramientas Teocráticas">
+  <meta property="og:description" content="Una nueva colección gratuita de vídeos para disfrutar, reflexionar y compartir. Próximamente.">
+  <link rel="canonical" href="https://pastranaalex-glitch.github.io/herramientas-teocraticas/videos.html">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="videos.css?v=20261201-1">
+  <script defer src="config.js"></script>
+  <script defer src="videos-catalogo.js?v=20261201-1"></script>
+  <script defer src="videos.js?v=20261201-1"></script>
+  <title>Vídeos bíblicos y naturaleza | Herramientas Teocráticas</title>
+</head>
+<body class="ht-video-page">
+  <a class="skip-link" href="#coleccion">Saltar a la colección de vídeos</a>
+  <header class="site-header ht-header-with-videos"><div class="container header-inner"><a class="brand" href="index.html" aria-label="Herramientas Teocráticas, inicio"><span class="brand-symbol" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><path d="M12 7v14M3 18V5.5A1.5 1.5 0 0 1 4.5 3H8a4 4 0 0 1 4 4 4 4 0 0 1 4-4h3.5A1.5 1.5 0 0 1 21 4.5V18h-5a4 4 0 0 0-4 3 4 4 0 0 0-4-3H3Z"/></svg></span><span class="brand-title">Herramientas <strong>Teocráticas</strong></span></a><nav class="primary-nav" aria-label="Navegación principal"><a href="index.html">Inicio</a><a href="index.html#herramientas">Aplicaciones</a><a href="videos.html" aria-current="page">Vídeos</a><a href="index.html#sugerencias">Sugerencias</a></nav></div></header>
+  <main>
+    <section class="ht-video-hero" aria-labelledby="video-page-title"><div class="container"><nav class="ht-video-breadcrumb" aria-label="Ruta de navegación"><a href="index.html">Inicio</a><span aria-hidden="true">/</span><span>Vídeos</span></nav><span class="ht-media-kicker">UNA NUEVA FORMA DE COMPARTIR</span><h1 id="video-page-title">Vídeos para disfrutar y compartir</h1><p class="ht-video-intro">Vídeos de temática bíblica y de naturaleza para ver personalmente y compartir con otras personas, de modo que también puedan beneficiarse de su contenido.</p><div class="ht-media-upcoming" id="proximamente"><span class="ht-media-badge">Próximamente</span><p>Estamos preparando los primeros vídeos. Cuando estén publicados, podrás verlos aquí y descargarlos gratuitamente desde su ficha.</p></div></div></section>
+    <section class="section" id="coleccion" aria-label="Colección de vídeos"><div class="container"><div class="ht-video-toolbar" role="group" aria-label="Filtrar vídeos por temática"><button type="button" class="ht-video-filter" data-video-filter="todos" aria-pressed="true">Todos</button><button type="button" class="ht-video-filter" data-video-filter="biblicos" aria-pressed="false">Vídeos bíblicos</button><button type="button" class="ht-video-filter" data-video-filter="naturaleza" aria-pressed="false">Naturaleza</button></div>
+      <section class="ht-video-group" id="biblicos" aria-labelledby="biblicos-title"><h2 id="biblicos-title">Vídeos bíblicos</h2><p>Historias y reflexiones sobre la esperanza, la fe y el futuro, con imágenes creadas para ayudar a comprender y conversar.</p><div class="ht-video-grid" id="videos-biblicos"></div></section>
+      <section class="ht-video-group" id="naturaleza" aria-labelledby="naturaleza-title"><h2 id="naturaleza-title">Naturaleza</h2><p>Animales, paisajes y detalles del mundo natural que invitan a observar con calma, aprender y reflexionar.</p><div class="ht-video-grid" id="videos-naturaleza"></div></section>
+      <noscript><p>Los primeros vídeos bíblicos y de naturaleza están en preparación. Este apartado se actualizará cuando estén disponibles.</p></noscript>
+      <section class="ht-video-purpose" aria-labelledby="purpose-title"><h2 id="purpose-title">Para ti y para beneficiar a otras personas</h2><p>Estos vídeos están pensados para disfrutarlos personalmente y compartirlos con familiares, amigos u otras personas. También pueden servir como apoyo para conversar, reflexionar y animar.</p><p>En cada ficha se indicará cuándo el vídeo está disponible para ver y descargar. Los contenidos de temática bíblica pertenecen a este proyecto independiente y no son producciones oficiales de jw.org.</p><p><a class="ht-media-textlink" href="index.html#noticias">Leer la noticia del nuevo apartado</a></p></section>
+    </div></section>
+  </main>
+  <footer class="footer"><div class="container footer-inner"><div class="footer-name"><strong>Herramientas Teocráticas</strong></div><div><p>Proyecto gratuito, independiente y no oficial. Sin anuncios, pagos ni registro.</p><nav class="ht-video-footer-links" aria-label="Enlaces del pie"><a href="index.html">Inicio</a><a href="index.html#herramientas">Aplicaciones</a><a href="index.html#noticias">Noticias</a><a href="#proximamente">Próximamente</a><a href="index.html#sugerencias">Sugerencias</a></nav></div><span>© <span id="year">2026</span></span></div></footer>
+  <dialog class="ht-video-dialog" id="video-dialog" aria-labelledby="video-dialog-title"><div class="ht-video-dialog-head"><h2 id="video-dialog-title">Ver vídeo</h2><button type="button" id="video-close" class="ht-video-close" aria-label="Cerrar reproductor">Cerrar</button></div><video id="video-player" controls playsinline preload="metadata" width="1920" height="1080">Tu navegador no puede reproducir este vídeo. Puedes descargar el archivo MP4 desde su ficha.</video><p id="video-dialog-note"></p><p id="video-feedback" class="ht-video-error" role="status" hidden>No se ha podido cargar el vídeo. Prueba de nuevo o utiliza la descarga de su ficha.</p></dialog>
+  <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"c3b3255ee9e649dea45b5127eef74fdd"}'></script>
+</body>
+</html>
