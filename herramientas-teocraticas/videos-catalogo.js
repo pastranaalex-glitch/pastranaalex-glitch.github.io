@@ -46,6 +46,20 @@ window.CATALOGO_VIDEOS_HT = [
     nota: 'Una explicación con escenas ilustrativas creadas con ayuda de inteligencia artificial; no es una producción oficial.'
   },
   {
+    id: 'el-sonido-que-falta',
+    categoria: 'naturaleza',
+    titulo: 'El sonido que falta',
+    descripcion: 'Descubre cómo la lechuza vuela casi sin hacer ruido, qué características de sus plumas lo hacen posible y cómo ese diseño inspira soluciones de ingeniería.',
+    estado: 'proximamente',
+    portada: 'imagenes/video-sonido-que-falta.webp',
+    portadaAlt: 'Lechuza volando silenciosamente sobre un prado nocturno bajo la luna, portada de El sonido que falta',
+    archivo: '',
+    descarga: '',
+    duracion: '1 min 25 s',
+    fecha: '',
+    nota: 'Vídeo terminado, pendiente de alojar el MP4 para activar la reproducción y descarga. Contiene recreaciones ilustrativas generadas con IA.'
+  },
+  {
     id: 'maravillas-naturaleza',
     categoria: 'naturaleza',
     titulo: 'Maravillas de la naturaleza',
