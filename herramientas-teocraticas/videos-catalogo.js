@@ -50,14 +50,14 @@ window.CATALOGO_VIDEOS_HT = [
     categoria: 'naturaleza',
     titulo: 'El sonido que falta',
     descripcion: 'Descubre cómo la lechuza vuela casi sin hacer ruido, qué características de sus plumas lo hacen posible y cómo ese diseño inspira soluciones de ingeniería.',
-    estado: 'proximamente',
+    estado: 'publicado',
     portada: 'imagenes/video-sonido-que-falta.webp',
     portadaAlt: 'Lechuza volando silenciosamente sobre un prado nocturno bajo la luna, portada de El sonido que falta',
-    archivo: '',
-    descarga: '',
+    archivo: 'https://github.com/pastranaalex-glitch/pastranaalex-glitch.github.io/releases/download/videos-naturaleza-2026-12/1.20EL_SONIDO_QUE_FALTA_VERSION_FINAL_1080P.mp4',
+    descarga: 'https://github.com/pastranaalex-glitch/pastranaalex-glitch.github.io/releases/download/videos-naturaleza-2026-12/1.20EL_SONIDO_QUE_FALTA_VERSION_FINAL_1080P.mp4',
     duracion: '1 min 25 s',
-    fecha: '',
-    nota: 'Vídeo terminado, pendiente de alojar el MP4 para activar la reproducción y descarga. Contiene recreaciones ilustrativas generadas con IA.'
+    fecha: '2026-12-01',
+    nota: 'Vídeo sobre el vuelo silencioso de la lechuza. Contiene recreaciones ilustrativas generadas con inteligencia artificial.'
   },
   {
     id: 'maravillas-naturaleza',
