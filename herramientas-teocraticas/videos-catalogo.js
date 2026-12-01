@@ -64,14 +64,14 @@ window.CATALOGO_VIDEOS_HT = [
     categoria: 'naturaleza',
     titulo: 'Cuando el mar responde',
     descripcion: 'Descubre cómo los delfines utilizan la ecolocalización: emiten chasquidos, escuchan los ecos y obtienen información de lo que les rodea bajo el agua.',
-    estado: 'proximamente',
+    estado: 'publicado',
     portada: 'imagenes/video-cuando-el-mar-responde.webp',
     portadaAlt: 'Delfín nadando bajo el mar y título Cuando el mar responde',
-    archivo: '',
-    descarga: '',
+    archivo: 'https://github.com/pastranaalex-glitch/pastranaalex-glitch.github.io/releases/download/videos-naturaleza-2026-12/CUANDO_EL_MAR_RESPONDE_1080P_OPTIMIZADO.mp4',
+    descarga: 'https://github.com/pastranaalex-glitch/pastranaalex-glitch.github.io/releases/download/videos-naturaleza-2026-12/CUANDO_EL_MAR_RESPONDE_1080P_OPTIMIZADO.mp4',
     duracion: '1 min 15 s',
-    fecha: '',
-    nota: 'Vídeo terminado, pendiente de publicar su MP4. Contiene ilustraciones y recreaciones generadas con inteligencia artificial.'
+    fecha: '2026-12-01',
+    nota: 'Contiene ilustraciones y recreaciones generadas con inteligencia artificial.'
   },
   {
     id: 'maravillas-naturaleza',
