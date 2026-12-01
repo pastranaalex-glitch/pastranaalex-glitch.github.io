@@ -18,6 +18,20 @@ window.CATALOGO_VIDEOS_HT = [
     nota: 'Vídeo en preparación. Las escenas son ilustrativas y están creadas con ayuda de inteligencia artificial.'
   },
   {
+    id: 'promesas-biblicas',
+    categoria: 'biblicos',
+    titulo: 'Promesas bíblicas',
+    descripcion: 'Un vídeo sobre las promesas que presenta la Biblia y la esperanza que transmiten, con una invitación a seguir investigando.',
+    estado: 'proximamente',
+    portada: 'imagenes/videos-biblicos.svg',
+    portadaAlt: 'Ilustración de un libro abierto y un paisaje de montañas',
+    archivo: '',
+    descarga: '',
+    duracion: '',
+    fecha: '',
+    nota: 'Vídeo en preparación para publicar. Contiene imágenes ilustrativas creadas con ayuda de inteligencia artificial.'
+  },
+  {
     id: 'maravillas-naturaleza',
     categoria: 'naturaleza',
     titulo: 'Maravillas de la naturaleza',
