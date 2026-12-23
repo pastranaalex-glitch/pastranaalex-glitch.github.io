@@ -40,17 +40,17 @@ window.CATALOGO_HT = [
   },
   {
     id: "reloj-reuniones", nombre: "Reloj de Reuniones PRO",
-    categoria: "reuniones", plataforma: "android", estado: "pendiente-publicacion",
+    categoria: "reuniones", plataforma: "android", estado: "publicado",
     icono: "clock", color: "sage",
     subtitulo: "Cronómetros, programa semanal y guías de reuniones",
-    descripcion: "Reloj para reuniones con dos controles de tiempo: horario general y cuenta atrás por asignación. El Pack 7.2 amplía la descarga de guías semanales y permite organizar las anteriores sin perder las personalizadas. La actualización está preparada como proyecto Android; la APK instalable está pendiente de compilación y prueba antes de publicar.",
+    descripcion: "Reloj para reuniones con dos controles de tiempo: horario general y cuenta atrás por asignación. El Pack 7.2 amplía la descarga de guías semanales y permite organizar las anteriores sin perder las personalizadas. La APK de actualización del Pack 7.2 está disponible para Android; se recomienda probarla y hacer una copia de seguridad antes de instalar.",
     funciones: ["Hora real y control del adelanto o retraso de la reunión", "Cuenta atrás independiente por parte, pausa y exceso visible", "Selección manual de asignaciones sin saltos automáticos", "Programa semanal y guías almacenadas para usar sin Internet", "Consulta configurable de 4, 6 u 8 semanas (6 por defecto)", "Historial de guías plegable y limpieza opcional protegida", "Exportación y recuperación de copias de seguridad"],
     ficha: [
       {titulo: "Control de la reunión", puntos: ["Sigue el horario previsto y la parte que está transcurriendo, sin que se cambie automáticamente el cronómetro activo.", "Visualiza el tiempo restante y el exceso de la asignación.", "Los controles permiten seleccionar manualmente qué intervención se está cronometrando."]},
       {titulo: "Novedades del Pack 7.2", puntos: ["Elige entre 4, 6 u 8 semanas para consultar las próximas guías publicadas.", "Muestra u oculta las guías anteriores sin eliminarlas.", "Ofrece una limpieza opcional con confirmación; conserva la guía activa y las editadas o guardadas manualmente.", "Las guías ya almacenadas no se sustituyen automáticamente para proteger los cambios."]},
-      {titulo: "Publicación e instalación", puntos: ["Pack 7.2 basado en la versión 1.6.2 del proyecto Android Studio.", "La APK está pendiente de compilar y verificar en una tablet; por ahora no existe una descarga instalable de esta actualización en la web.", "Antes de instalar una actualización se recomienda exportar una copia de seguridad."]}
+      {titulo: "Publicación e instalación", puntos: ["Pack 7.2 basado en la versión 1.6.2 del proyecto Android Studio.", "APK Debug del Pack 7.2 disponible para descarga. Antes de instalar conviene exportar una copia de seguridad y comprobar que la firma coincide con la instalación anterior.", "Antes de instalar una actualización se recomienda exportar una copia de seguridad."]}
     ],
-    version: "1.6.2", pack: "7.2", fecha: "23/12/2026", archivo: ""
+    version: "1.6.2", pack: "7.2", fecha: "23/12/2026", archivo: "descargas/RelojReunionesPRO_Pack7_2_Debug.apk"
   },
   {
     id: "lector-facil", nombre: "Lector Fácil",
